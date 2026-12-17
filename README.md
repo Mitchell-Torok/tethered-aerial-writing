@@ -6,8 +6,15 @@ whiteboard marker in a 3D-printed mount and is flown from motion-capture feedbac
 model predictive controller with a disturbance observer for the tether pull and a separate
 contact controller that presses the pen against the board.
 
-On 5 September 2026 the system drew 140 names over 72 flights and 4.1 h airborne, without an
-in-flight failure.
+<p align="center">
+  <img src="media/whiteboard_timelapse.gif" width="640" alt="Timelapse of the three whiteboards filling with visitors' names over the day">
+  <br><em>Open Day, 5 September 2026: 140 names over 72 flights and 4.1 h airborne, without an in-flight failure.</em>
+</p>
+
+<p align="center">
+  <img src="media/precision_test.gif" width="420" alt="The quadcopter pecking a 3x3 grid of points on the middle board">
+  <br><em>Precision and accuracy test: ten fresh approaches to each of nine points on a board.</em>
+</p>
 
 > **The code and data will be released here upon acceptance of the paper.**
 
