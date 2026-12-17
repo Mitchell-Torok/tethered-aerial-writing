@@ -16,14 +16,20 @@ contact controller that presses the pen against the board.
   <br><em>Precision and accuracy test: ten fresh approaches to each of nine points on a board.</em>
 </p>
 
-> **The code and data will be released here upon acceptance of the paper.**
+> **The flight data is available now in [`data/`](data/). The code, CAD and analysis scripts will be
+> released here upon acceptance of the paper.**
+
+## Data
+
+[`data/`](data/) holds the full 100 Hz flight log of the Open Day, the supplementary experiment
+flights and the calliper measurements. See [`data/README.md`](data/README.md) for the column
+definitions and the index of runs.
 
 ## What will be released
 
 | Folder | Contents |
 |---|---|
 | `src/` | The ROS 2 workspace: motion capture, web kiosk and stroke generation, MPC controller, ExpressLRS link and RViz panel |
-| `data/` | The full 100 Hz flight log of the Open Day, the supplementary experiment flights and the calliper measurements |
 | `analysis/` | The scripts that produce the numbers and figures in the paper |
 | `cad/` | The 3D-printed TPU pen mount and the motion-capture marker mounts (STL) |
 
